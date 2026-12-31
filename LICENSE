@@ -1,0 +1,57 @@
+PY32-Programmer — Proprietary Software License
+Copyright (c) 2026 zamanimahdi. All rights reserved.
+
+This program ("the Software") is proprietary. The compiled binaries published in
+this repository are made available to end users ONLY under the terms below. By
+downloading, copying, installing, or using the Software you accept these terms.
+If you do not accept them, do not use the Software.
+
+1. GRANT
+   You are granted a personal, non-exclusive, non-transferable, revocable license
+   to download and run the unmodified compiled Software on computers you own or
+   control, for your own use, free of charge.
+
+2. RESTRICTIONS — you may NOT:
+   a. redistribute, republish, mirror, resell, rent, lend, sublicense, or
+      otherwise make the Software or any copy of it available to any third party,
+      whether for a fee or free of charge;
+   b. modify, adapt, translate, or create derivative works of the Software;
+   c. decompile, disassemble, reverse engineer, or otherwise attempt to derive the
+      source code or internal design of the Software, except, and only to the exact
+      extent, that this restriction is prohibited by applicable mandatory law or is
+      expressly permitted by the license of a bundled third-party component (see
+      section 6);
+   d. remove, alter, or obscure any copyright, author, or other notice in the
+      Software or this repository;
+   e. use the name of the author to endorse or promote any product.
+
+3. OWNERSHIP
+   The Software is licensed, not sold. All title, ownership, and intellectual
+   property rights in and to the Software remain with the author.
+
+4. NO WARRANTY
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+   FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. Programming microcontrollers can
+   erase or brick devices; you use the Software entirely at your own risk.
+
+5. LIMITATION OF LIABILITY
+   IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM,
+   OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+   SOFTWARE, INCLUDING DAMAGE TO ANY HARDWARE.
+
+6. THIRD-PARTY COMPONENTS
+   The binaries bundle third-party open-source components that remain under their
+   own licenses, including Qt for Python / PySide6 (LGPL v3), pyOCD (Apache License
+   2.0), and device data and flash algorithms from Puya's CMSIS packs. Nothing in
+   this license limits any right you are granted by those licenses. In particular,
+   where the LGPL v3 applies to the bundled Qt libraries, you retain the rights it
+   grants with respect to those libraries (including reverse engineering solely for
+   debugging your own modifications to them and relinking them). The restrictions
+   in section 2 apply to the author's own code and to the Software as a whole only
+   to the extent permitted by those third-party licenses.
+
+7. TERMINATION
+   This license terminates automatically if you breach any term. On termination you
+   must stop using and delete all copies of the Software.
